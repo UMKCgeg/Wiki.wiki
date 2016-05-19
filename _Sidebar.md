@@ -1,4 +1,4 @@
-# GEG Wiki
+# [GEG Wiki](Home)
 
 * [[Coding]]
 * [[Astronomy Tools]]
