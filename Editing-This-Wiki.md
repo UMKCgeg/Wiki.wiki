@@ -40,7 +40,7 @@ Also note that if you want to display any character that is used in the Markdown
 
 #### Adding images
 
-Images are kind of a pain in the butt, unfortunately. You'll have to upload the image somewhere first. There is a folder in the code section of this repository names image, that is a good place to put them. It's easy to get a link to an image from there, too. Then the syntax is `[](image link)`. You can fill the`[]` with text if you want hover-text.
+Images are kind of a pain in the butt, unfortunately. It only will work with images that already exist online. If your image is already online, then great, but if not, you'll have to upload the image somewhere first. There is a folder in the code section of this repository names images, that is a good place to put them. It's easy to get a link to an image from there, too. You could also use something like Imgur. Then the syntax is `[](image link)`. You can fill the`[]` with text if you want hover-text.
 
 #### Headers
 
