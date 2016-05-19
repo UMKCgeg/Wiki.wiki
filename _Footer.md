@@ -1,0 +1,1 @@
+Developed by members of the UMKC Galaxy Evolution Group
