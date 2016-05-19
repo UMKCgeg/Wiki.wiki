@@ -1,1 +1,1 @@
-Developed by members of the UMKC Galaxy Evolution Group
+Developed by members of the [UMKC Galaxy Evolution Group](http://cas.umkc.edu/physics/research_groups/GalEvolGroup/)
