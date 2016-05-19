@@ -1,0 +1,1 @@
+Scientific writing is an important part of being a scientists. Here are some links on how to write well.
