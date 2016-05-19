@@ -5,7 +5,7 @@ Welcome to the homepage of the UMKC GEG wiki! This holds a bunch of information 
 ## Page Listings:
 
 Here are the main categories that are currently in the wiki:
-* Coding
-* Astronomy Tools
-* Writing
-* Editing This Wiki
+* [[Coding]]
+* [[Astronomy Tools]]
+* [[Writing]]
+* [[Editing This Wiki]]
