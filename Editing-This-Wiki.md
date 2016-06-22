@@ -10,7 +10,7 @@ From here, you will see the raw Markdown that was used to create the page. There
 
 Github uses Markdown to format it's wiki pages, so you'll need to know a little bit of that to make good pages. [This cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good reference. I'll put some of the important things below, but if there's anything you want to do, take a look at that or Google. There are plenty of references available. You can also hit the `?` in the toolbar above the edit page, which has a bunch of info too.
 
-One minor thing to be aware of when editing is that you need a blank line between paragraphs to make it become a new paragraph. Just going to the next line will keep it in the same paragraph, which is annoying. Be aware of that when editing pages.
+One minor thing to be aware of when editing is that you need a blank line between paragraphs to make it become a new paragraph. Just going to the next line will keep it in the same paragraph, which is probably not what you want. Be aware of that when editing pages.
 
 #### Linking to other pages
 
