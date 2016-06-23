@@ -1,6 +1,6 @@
-This is the homepage for the coding section of the wiki.
+Coding is an extremely important part of astronomy research, so knowing how to things makes research a lot less painful. These pages will give tips and tricks on how to make the most out of the code you write.
 
-Here are some of the subpages that will be useful.
+# Subpages
 
 * [[Python]]
 * [[IDL]]
