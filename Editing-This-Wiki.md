@@ -1,8 +1,12 @@
 This page holds a bunch of tips and tricks for how to edit the wiki, as well as some info on how the wiki if arranged.
 
+# Important Note
+
+Everything on the wiki is public to everyone. It can only be edited by members of the GEG, but everyone can see it. Don't put things like data products, proprietary codes, or anything else that is sensitive on here. Put those in something password protected like the N drive. That said, feel free to share code that you don't mind being public. A lot of what we write, especially when it comes to plotting or simple data analysis, is perfectly fine to share with the world.
+
 # Editing Existing Pages
 
-When you are logged into Github and on a page of the wiki, there will be an edit button on the top right of the page. Click that, and you will be brought to the edit page.
+This all assumes you have a GitHub account and are a collaborator for the wiki. When you are logged into Github and on a page of the wiki, there will be an edit button on the top right of the page. Click that, and you will be brought to the edit page.
 
 From here, you will see the raw Markdown that was used to create the page. There is a header with quick links to a few useful item in creating pages. Above that are two tabs with `Write` and `Preview`. Clicking the preview tab shows you what the page will look like once you save it. At the bottom of the page there is an option to add a message explaining the change. Please fill this out, as it will help the revision history look nicer, and help others understand what you've done. Then hit the green `Save Page` to save your edits. 
 
@@ -105,7 +109,3 @@ The sidebar is structured just like any other page. Hit the pencil on the sideba
 # Wiki Structure
 
 So far, the wiki is laid out in a hierarchical structure. The home page has links to all the main subpages, which also have links in the sidebar. Each subpage has all the links to the subsubpages, which is where most of the information will likely be. 
-
-
-
-***
