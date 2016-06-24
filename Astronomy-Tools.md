@@ -3,3 +3,4 @@ There are many tools we use in astronomy, and this page holds some tips and tric
 * [[Source Extractor]]
 * [[DS9]]
 * [[IRAF]]
+* [[DAOPhot]]
