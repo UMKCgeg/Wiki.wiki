@@ -7,7 +7,6 @@ Welcome to the homepage of the UMKC GEG wiki! This holds a bunch of information 
 Here are the main categories that are currently in the wiki:
 * [[Coding]]
 * [[Astronomy Tools]]
-* [[Writing]]
 * [[Editing This Wiki]]
 
 If you're not familiar with Markdown, you might want to take a look at the [[Editing This Wiki]] page before editing any pages. Editing this wiki is not a "what you see is what you get" process, so looking through that page should reduce the pain when you start editing pages.
