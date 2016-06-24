@@ -1,6 +1,38 @@
 DAOPhot is a tool to do profile fitting photometry, which is useful in crowded fields. It can be a complicated tool to use, but sometimes is the only tool that will produce correct results. This page describes how to use DAOPhot from start to finish. There is a standalone version of DAOPhot, but there is also a version contained in IRAF, which is nice. 
 
-# Setting up Paramter Files (under construction)
+# Setting up Parameters
+
+DAOPhot has a ton of parameters that you can get totally overwhelmed with. There are `datapars`, `centerpars`, `findpars`, `fitskypars`, `photpars`, and finally `daopars`. There are also two ways to use these parameters. You can either modify them in your IRAF session with `epar`, or save them to a file for future use. Writing them to a file is often the best choice, so you don't have to re-input everything if you start a new IRAF session. To do this, use `epar` to edit all your parameters of choice. Before exiting, press `:w` to write the parameters. They will likely be written to somewhere in your `iraf/` directory, but it should tell you where it wrote them. You can move the written parameter files wherever you want, and pass them in to other daophot function.
+
+## Key parameters
+
+While you should look through all the parameters to see if there is anything that is of importance to your specific case, there are a few highly-important ones that you shouldn't neglect. These are broken down by type.
+
+### `daopars`
+
+The whole `daopars` file is important. Look at it carefully.
+
+### `photpars`
+
+* `apertures`: Aperture radius for the initial aperture photometry.
+* `zmag`: Zeropoint of the magnitude system you want to use.
+
+### `fitskypars`
+
+* `salgorithm`: Definitely the most important thing in this file, this sets the method for determining the sky value. The default value `mode` should work well in most cases, but a `constant` value might be good too.
+* `annulus` and `dannulus`: Radius and with of the sky annulus.
+* `skyvalue`: Value of the background. This will be subtracted off everywhere.
+
+### `datapars`
+
+* `scale`: This is a weird parameter, but if you leave it set at 1, all other values will be in pixel values. This is probably the easiest way to use DAOPhot.
+* `fwhmpsf`: Full Width at Half Max of the PSF. This can be a rough estimate.
+* `sigma`: This is the standard deviation of the background. 
+* Most of the other parameters are only used for errors, so input them if you want DAOPhot to give you good errors. If you're going to calculate your own errors, you don't need to worry about these.
+
+### Note:
+
+You can always run `help name_of_task` in IRAF to get the documentation. Running `help daopars`, for example, will give you explanations of all the parameters in the `daopars` file.
 
 # Creating PSF
 
@@ -39,4 +71,21 @@ psf image pstfile=manual_pst.cat datapars=datapars.par daopars=daopars.par inter
 
 This will create our PSF file. The file isn't quite what you would expect. All the info about the shape of the PSF is in the header of the file, while the data (that would show up in DS9, for example) holds the residuals of the average PSF from the model. 
 
-# Doing Photometry (under construction)
+# Doing Photometry
+
+From here, we are ready to do the photometry process. If we know the locations of our objects that we want to fit, we have to rerun both `phot` and `allstar` (the first does aperture photometry to get a rough first guess, then the second does the actual profile fitting). We can use the following command (again formatted to be inside a script).
+
+```
+phot coords=your_coords.txt output=forced_coords.cat datapars=datapars.par photpars=photpars.par fitskypars=fitskypars.par
+allstar photfile=forced_coords.cat datapars=datapars.par daopars=daopars.par
+```
+
+Use the `wcsin` parameter in `phot` to tell the code whether your input coords file is in ra/dec or pixels. 
+
+The `allstar` command produces a bunch of outputs. Assuming you left the output files at their default names, the main ones are the `image.als.#` catalog, which are the photometry catalog, and the `image.sub.#.fits`, which is the image with the objects subtracted. The `#` in each output is a number. DAOPhot won't overwrite any of your old files if you don't specify a name, it will just increment the number. Looking at the subtracted image is a good way to see how well the photometry did. If the stars are gone, and look to be at the same level as the background with no residuals, then the process worked well. This image shows an example of a pretty good vs pretty bad fitting process:
+
+![](https://github.com/UMKCgeg/Wiki/blob/master/wiki_images/DAOPhot_subtraction.png)
+
+This is two fits done on the same region of space. The dark spots are masks, primarily for extremely bright stars or extended objects. While there is one object that was fit poorly on the left side (and it was likely an extended object), there are many such examples on the right. Some objects weren't subtracted much, and some were over-subtracted. When this happens, it means you need to take a close look at the parameters you used. If nothing changes there, you may need to remake your PSF, being very careful to select only stars that are truly unsaturated, not extended objects, and not contaminated. 
+
+If you do not know the location of your sources, things are a little more complicated. The basic idea is to run `allstar` on the residual image over and over again until all sources are subtracted, but I haven't had to do this. Google is a good resource here. DAOPhot is a popular photometry code, so you should be able to find a good resource. 
