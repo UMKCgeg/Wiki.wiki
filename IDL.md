@@ -1,1 +1,0 @@
-IDL is a programming language that is based on arrays. This makes it really efficient and easy to work with data.
