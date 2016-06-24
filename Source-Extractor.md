@@ -1,1 +1,0 @@
-Source Extractor is a program that is used to do photometry of galaxies. This page will hold info about how to do that well.
