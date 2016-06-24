@@ -3,6 +3,5 @@ Coding is an extremely important part of astronomy research, so knowing how to t
 # Subpages
 
 * [[Python]]
-* [[IDL]]
 * [[Using Github]]
 * [[Publicizing Your Code]]
