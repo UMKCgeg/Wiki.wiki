@@ -107,7 +107,3 @@ See the Github section of the wiki to learn more about this. **ADD A LINK ONCE T
 # Sidebar/Footer
 
 The sidebar is structured just like any other page. Hit the pencil on the sidebar to edit it. The footer works the same way.
-
-# Wiki Structure
-
-So far, the wiki is laid out in a hierarchical structure. The home page has links to all the main subpages, which also have links in the sidebar. Each subpage has all the links to the subsubpages, which is where most of the information will likely be. 
