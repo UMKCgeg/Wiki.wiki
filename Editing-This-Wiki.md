@@ -44,7 +44,9 @@ Also note that if you want to display any character that is used in the Markdown
 
 #### Adding images
 
-Images are kind of a pain in the butt, unfortunately. It only will work with images that already exist online. If your image is already online, then great, but if not, you'll have to upload the image somewhere first. There is a folder in the code section of this repository names images, that is a good place to put them. It's easy to get a link to an image from there, too. You could also use something like Imgur. Then the syntax is `![](image link)`. That exclamation mark tells it it's an image, so don't forget it. You can fill the`[]` with text if you want hover-text.
+Images are kind of a pain in the butt, unfortunately. It only will work with images that already exist online. If your image is already online, then great, but if not, you'll have to upload the image somewhere first. There is a folder in the code section of this repository named `wiki_images` that is a good place to put them. To do this, the easiest way is to just navigate to the [wiki_images folder](https://github.com/UMKCgeg/Wiki/tree/master/wiki_images). There will be a button in the top right labeled `Upload Files`. Upload the file, add a message describing the image you are adding, then commit your changes. After you upload the image, find it again in the `wiki_images` directory, right click on it's name in the list, then copy the link address. As a side note, please name the image something useful before uploading so everyone can tell what it is for.
+
+Then the syntax is `![](image link)`. That exclamation mark tells it it's an image, so don't forget it. You can fill the`[]` with text if you want hover-text.
 
 #### Headers
 
