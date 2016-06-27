@@ -14,7 +14,7 @@ Another option that's gaining popularity is the Jupyter notebook. This unorthodo
 
 ## Making a Python script executable
 
-If you want to make an executable out of your Python script, you can. This will allow you to call `yourscript.py` from the command line rather than `python yourscript.py`. This doesn't sound like a big deal, but can be nice if you have created a self-contained tool that would be useful to run from the command line. Note that you also don't even need the `.py` extension if you make your file executable.
+If you want to make an executable out of your Python script, you can. This will allow you to call `yourscript.py` from the command line rather than `python yourscript.py`. This doesn't sound like a big deal, but can be nice if you have created a self-contained tool that would be useful to run from the command line with minimum hassle for the user. Note that you also don't even need the `.py` extension if you make your file executable.
 
 To do this, add this line at the very beginning of your file: 
 
@@ -26,17 +26,7 @@ The comment is needed. This tells the machine where to look for the Python versi
 
 Then you'll need to change the permissions of your file to be executable. One way to do this is with `chmod 755 yourscript.py` from the command line. That does it! Your script is now executable. 
 
-When writing Python scripts like this, best practice is to format your file like so:
-
-```python
-def main():
-    # your code here
-
-if __name__ == "__main__":
-    main()
-```
-
-rather than having all your code outside of any function. This is to allow the file to be imported elsewhere. If you don't put things in the main, then it will run whenever the code is executed. It's not a huge deal, but it something to be aware of. [There's more info on this here.](http://stackoverflow.com/questions/419163/what-does-if-name-main-do)
+When you have a Python script like this, there are some best practices to be aware of. [Read this for more info.](http://stackoverflow.com/questions/419163/what-does-if-name-main-do) The recommendations here aren't absolutely necessary, but may be helpful in some circumstances. 
 
 # Useful Links
 * [Python Tutorial](https://github.com/gillenbrown/PythonTutorial): This repository contains some python tutorials focused on astronomy specific stuff. It covers Jupyter notebooks, plotting in Python, and eventually astropy tables, which are a very useful data table format. It does assume some knowledge of basic Python.
