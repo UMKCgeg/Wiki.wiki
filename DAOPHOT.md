@@ -1,5 +1,7 @@
 DAOPhot is a tool to do profile fitting photometry, which is useful in crowded fields. It can be a complicated tool to use, but sometimes is the only tool that will produce correct results. This page describes how to use DAOPhot from start to finish. There is a standalone version of DAOPhot, but there is also a version contained in IRAF, which is nice. 
 
+The following tutorial assumes you need to find your stars, and relies on scripts. If you already know where your stars are, and want an introduction to using the command line interface, check out [this pdf](https://github.com/UMKCgeg/Wiki/blob/master/daophot%20instructions.pdf). It also contains good descriptions of a lot of the DAOPHOT parameters.
+
 # Setting up Parameters
 
 DAOPhot has a ton of parameters that you can get totally overwhelmed with. There are `datapars`, `centerpars`, `findpars`, `fitskypars`, `photpars`, and finally `daopars`. There are also two ways to use these parameters. You can either modify them in your IRAF session with `epar`, or save them to a file for future use. Writing them to a file is often the best choice, so you don't have to re-input everything if you start a new IRAF session. To do this, use `epar` to edit all your parameters of choice. Before exiting, press `:w` to write the parameters. They will likely be written to somewhere in your `iraf/` directory, but it should tell you where it wrote them. You can move the written parameter files wherever you want, and pass them in to other daophot function.
