@@ -4,6 +4,14 @@ This page holds a bunch of tips and tricks for how to edit the wiki, as well as 
 
 Everything on the wiki is public to everyone. It can only be edited by members of the GEG, but everyone can see it. Don't put things like data products, proprietary codes, or anything else that is sensitive on here. Put those in something password protected like the N drive. That said, feel free to share code that you don't mind being public. A lot of what we write, especially when it comes to plotting or simple data analysis, is perfectly fine to share with the world.
 
+# What to Add
+
+This wiki is a repository of all knowledge that would be useful for doing astronomy. This can range from guides on how to use specific tools, ways to improve coding, or even simple tips and tricks for using tools everyone already knows how to use. If you've found something useful when doing your work, add it somewhere here, no matter how small. 
+
+## Where to add it
+
+If there is an existing page that already has a lot of info about the topic that you're interested in contributing to, consider adding your information there. If there isn't one, but your topic fits into one of the main categories that already exist (ie ones that have links on the homepage and sidebar), make a new page and link to it from within that section. For example, if you make a page on IDL programming, link to it from the [[Coding]] page. If your idea for a new page is not contained within one of those categories, go ahead and make a new one that covers the info you want to add. Make sure to link to it from the home page and sidebar once you're done. It would be ideal if your new topic was broad enough that multiple pages could be written about it, so we don't end up with a ton of pages in the sidebar, but if not that's not a big deal. 
+
 # Editing Existing Pages
 
 This all assumes you have a GitHub account and are a collaborator for the wiki. When you are logged into Github and on a page of the wiki, there will be an edit button on the top right of the page. Click that, and you will be brought to the edit page.
