@@ -1,4 +1,4 @@
-This page holds a bunch of tips and tricks for how to edit the wiki, as well as some info on how the wiki if arranged.
+This page holds a bunch of tips and tricks for how to edit the wiki.
 
 # Important Note
 
@@ -110,7 +110,9 @@ To delete a page, go into the edit mode for a page, and there will be a large re
 
 # Adding Code
 
-See the Github section of the wiki to learn more about this. **ADD A LINK ONCE THAT IS UP AND RUNNING!**
+The easiest way to add small code snippets to the wiki is the way described above. The code will show up on the page where it's easy for the reader to see it in context. If you want to upload larger code files, you can. The easiest way to so this is to navigate to the [`code` section of the repository](https://github.com/UMKCgeg/Wiki), which can also be found in the bar near the top of the page. There will be a button that gives you the opportunity to `upload files`. You can upload files directly with that. 
+
+If you want to modify existing code, you can click on the file to view it. There will be a pencil icon in the top right that will let you modify code. You can also clone the whole repository to your machine, and make changes that way. See the [[Using Github]] page for more info.
 
 # Sidebar/Footer
 
