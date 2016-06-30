@@ -35,4 +35,4 @@ When you have a Python script like this, there are some best practices to be awa
 
 # Other Python related pages
 * [[Source Extractor from within Python]]
-* [[ezgal]]
+* [[EzGal]]
