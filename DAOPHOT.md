@@ -1,10 +1,10 @@
-DAOPhot is a tool to do profile fitting photometry, which is useful in crowded fields. It can be a complicated tool to use, but sometimes is the only tool that will produce correct results. This page describes how to use DAOPhot from start to finish. There is a standalone version of DAOPhot, but there is also a version contained in IRAF, which is nice. 
+DAOPHOT is a tool to do profile fitting photometry, which is useful in crowded fields. It can be a complicated tool to use, but sometimes is the only tool that will produce correct results. This page describes how to use DAOPHOT from start to finish. There is a standalone version of DAOPHOT, but there is also a version contained in IRAF, which is nice. 
 
 The following tutorial assumes you need to find your stars, and relies on scripts. If you already know where your stars are, and want an introduction to using the command line interface, check out [this pdf](https://github.com/UMKCgeg/Wiki/blob/master/daophot%20instructions.pdf). It also contains good descriptions of a lot of the DAOPHOT parameters.
 
 # Setting up Parameters
 
-DAOPhot has a ton of parameters that you can get totally overwhelmed with. There are `datapars`, `centerpars`, `findpars`, `fitskypars`, `photpars`, and finally `daopars`. There are also two ways to use these parameters. You can either modify them in your IRAF session with `epar`, or save them to a file for future use. Writing them to a file is often the best choice, so you don't have to re-input everything if you start a new IRAF session. To do this, use `epar` to edit all your parameters of choice. Before exiting, press `:w` to write the parameters. They will likely be written to somewhere in your `iraf/` directory, but it should tell you where it wrote them. You can move the written parameter files wherever you want, and pass them in to other daophot function.
+DAOPHOT has a ton of parameters that you can get totally overwhelmed with. There are `datapars`, `centerpars`, `findpars`, `fitskypars`, `photpars`, and finally `daopars`. There are also two ways to use these parameters. You can either modify them in your IRAF session with `epar`, or save them to a file for future use. Writing them to a file is often the best choice, so you don't have to re-input everything if you start a new IRAF session. To do this, use `epar` to edit all your parameters of choice. Before exiting, press `:w` to write the parameters. They will likely be written to somewhere in your `iraf/` directory, but it should tell you where it wrote them. You can move the written parameter files wherever you want, and pass them in to other DAOPHOT functions.
 
 ## Key parameters
 
@@ -27,10 +27,10 @@ The whole `daopars` file is important. Look at it carefully.
 
 ### `datapars`
 
-* `scale`: This is a weird parameter, but if you leave it set at 1, all other values will be in pixel values. This is probably the easiest way to use DAOPhot.
+* `scale`: This is a weird parameter, but if you leave it set at 1, all other values will be in pixel values. This is probably the easiest way to use DAOPHOT.
 * `fwhmpsf`: Full Width at Half Max of the PSF. This can be a rough estimate.
 * `sigma`: This is the standard deviation of the background. 
-* Most of the other parameters are only used for errors, so input them if you want DAOPhot to give you good errors. If you're going to calculate your own errors, you don't need to worry about these.
+* Most of the other parameters are only used for errors, so input them if you want DAOPHOT to give you good errors. If you're going to calculate your own errors, you don't need to worry about these.
 
 ### Note:
 
@@ -38,7 +38,7 @@ You can always run `help name_of_task` in IRAF to get the documentation. Running
 
 # Creating PSF
 
-Creating a good PSF is the most important part of using DAOPhot. To do this, you'll need to create a list of PSF stars that DAOPhot will combine to make the PSF. You can either run the following tasks from the command line, or create a script. I prefer to create an IRAF script, since it is easier and doesn't involve using `epar` a bunch on the following commands.
+Creating a good PSF is the most important part of using DAOPHOT. To do this, you'll need to create a list of PSF stars that DAOPHOT will combine to make the PSF. You can either run the following tasks from the command line, or create a script. I prefer to create an IRAF script, since it is easier and doesn't involve using `epar` a bunch on the following commands.
 
 ```
 daofind image datapars=datapars.par 
@@ -46,7 +46,7 @@ phot image datapars=datapars.par photpars=photpars.par fitskypars=fitskypars.par
 pstselect image datapars=datapars.par daopars=daopars.par interactive=n0
 ```
 
-You can do interactive mode on pstselect if you want, but I didn't have much luck getting it to work properly. I manually selected stars afterward. Note that the `daofind`, `phot`, and `pstselect` commands output catalogs that are named by DAOPhot. If you want to name them yourself, you can do that by passing in the appropriate parameters. 
+You can do interactive mode on pstselect if you want, but I didn't have much luck getting it to work properly. I manually selected stars afterward. Note that the `daofind`, `phot`, and `pstselect` commands output catalogs that are named by DAOPHOT. If you want to name them yourself, you can do that by passing in the appropriate parameters. 
 
 This process creates a catalog of the objects most likely to be stars in your image, which is stored in the output of the `pstselect` command. They may not be good, though, so we should go through them manually to verify. It can be helpful to create regions files from the `pstselect` output, so I wrote a Python code snippet to do that.
 
@@ -90,4 +90,8 @@ The `allstar` command produces a bunch of outputs. Assuming you left the output 
 
 This is two fits done on the same region of space. The dark spots are masks, primarily for extremely bright stars or extended objects. While there is one object that was fit poorly on the left side (and it was likely an extended object), there are many such examples on the right. Some objects weren't subtracted much, and some were over-subtracted. When this happens, it means you need to take a close look at the parameters you used. If nothing changes there, you may need to remake your PSF, being very careful to select only stars that are truly unsaturated, not extended objects, and not contaminated. 
 
-If you do not know the location of your sources, things are a little more complicated. The basic idea is to run `allstar` on the residual image over and over again until all sources are subtracted, but I haven't had to do this. Google is a good resource here. DAOPhot is a popular photometry code, so you should be able to find a good resource. 
+If you do not know the location of your sources, things are a little more complicated. The basic idea is to run `allstar` on the residual image over and over again until all sources are subtracted, but I haven't had to do this. Google is a good resource here. DAOPHOT is a popular photometry code, so you should be able to find a good resource. 
+
+# Sidenote on Masking
+
+It doesn't seem like DAOPHOT directly supports masking. There is a way to get around this, though. There is a parameter in the `datapars` file called `datamax` that can be used instead. By modifying the pixels in the image to be higher than the `datamax` parameter, you can effectively simulate masking. This modification can be done with astropy or other tools. 
