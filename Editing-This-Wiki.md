@@ -1,5 +1,15 @@
 This page holds a bunch of tips and tricks for how to edit the wiki.
 
+# Table of Contents
+* [Important Note](#important-note)
+* [What to Add](#what-to-add)
+* [Editing Existing Pages](#editing-existing-pages)
+* [Creating New Pages](#creating-new-pages)
+* [Deleting A Page](#deleting-a-page)
+* [Adding Code](#adding-code)
+* [Sidebar/Footer](#sidebarfooter)
+
+
 # Important Note
 
 Everything on the wiki is public to everyone. It can only be edited by members of the GEG, but everyone can see it. Don't put things like data products, proprietary codes, or anything else that is sensitive on here. Put those in something password protected like the N drive. That said, feel free to share code that you don't mind being public. A lot of what we write, especially when it comes to plotting or simple data analysis, is perfectly fine to share with the world.
@@ -29,6 +39,10 @@ One minor thing to be aware of when editing is that you need a blank line betwee
 This is a big one. The general syntax for links is `[link text](link URL)`. It will show up like this: [link text](http://cas.umkc.edu/physics/research_groups/GalEvolGroup/). 
 
 Linking to other pages of the wiki is easy. You can simply use the name of the page as the URL. So for example, `[test](Home)` turns into [test](Home). You can also just wrap the name of the wiki page in double `[]` to just use the name of the page as the link title. For example, `[[Coding]]` turns into [[Coding]]. Note that this syntax only works for wiki pages.
+
+#### Linking to specific parts of a document
+
+Each header creates a new section that you can link to. Within the same document, just link to `#name-of-header`. Nothing is capitalized, and spaces are replaced with hyphens. For example, `#linking-to-specific-parts-of-a-document` goes [to this section.](#linking-to-specific-parts-of-a-document) This can be used to create a table of contents, like was done here.
 
 #### Code snippets
 
@@ -102,10 +116,6 @@ Notice how the outer pipes are not needed, and they don't need to be all lined u
 Putting three or more hypens `-`, underscores `_`, or asterisks `*` will put a line, like this.
 
 ***
-
-#### Linking to specific parts of a document
-
-Each header creates a new section that you can link to. Within the same document, just link to `#name of header`. For example, `#Linking to specific parts of a document` goes [to this section.](#Linking to specific parts of a document) This can be used to create a table of contents, like was done here.
 
 # Creating New Pages
 
