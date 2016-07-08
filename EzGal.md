@@ -72,3 +72,5 @@ sed = model.get_sed_z(3, 1.0, units="Fv")
 ```
 
 This gets the spectra of a galaxy at redshift 1.0 that formed at redshift 3. 
+
+To plot an SED, just get the wavelengths (or frequencies) of the model using `model.ls` (or `model.vs`). Then we can simply plot `plt.plot(model.ls, sed)`. You will need to adjust the limits (and probably use log scaling), but that will plot the SED.
