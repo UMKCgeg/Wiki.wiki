@@ -36,7 +36,7 @@ There are also [Astropy Tutorials](http://www.astrobetter.com/astropy-tutorials-
 # Other Python related pages
 * [[Source Extractor from within Python]]
 * [[EzGal]]
-* [[Pyraf]]
+* [[PyRAF]]
 
 # Other Useful Links
 * [Sinistra](http://sinistra.readthedocs.org/): A Python library that has many useful astronomy related functions and classes that may not be found in other packages. There are a lot of simple things that are pretty simple to do, but having them already done is a time saver.
