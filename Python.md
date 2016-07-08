@@ -34,9 +34,10 @@ Members of the GEG have written some introductory Python tutorials that are host
 There are also [Astropy Tutorials](http://www.astrobetter.com/astropy-tutorials-learn-how-to-do-common-astro-tasks-with-astropy-and-python/) on AstroBetter than introduce some useful things Astropy can do.
 
 # Other Python related pages
-* [[Source Extractor from within Python]]
-* [[EzGal]]
-* [[PyRAF]]
+* [[Source Extractor from within Python]]: How to write a wrapper for Source Extractor
+* [[EzGal]]: How to use Stellar Population Synthesis Models
+* [[PyRAF]]: A wrapper for IRAF in Python
+* [[Publicizing Your Code]]: Has info on how to make your Python code easily accessible to others with `pip`.
 
 # Other Useful Links
 * [Sinistra](http://sinistra.readthedocs.org/): A Python library that has many useful astronomy related functions and classes that may not be found in other packages. There are a lot of simple things that are pretty simple to do, but having them already done is a time saver.
