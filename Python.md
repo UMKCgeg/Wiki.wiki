@@ -28,12 +28,16 @@ Then you'll need to change the permissions of your file to be executable. One wa
 
 When you have a Python script like this, there are some best practices to be aware of. [Read this for more info.](http://stackoverflow.com/questions/419163/what-does-if-name-main-do) The recommendations here aren't absolutely necessary, but may be helpful in some circumstances. 
 
-# Useful Links
-* [Python Tutorial](https://github.com/gillenbrown/PythonTutorial): This repository contains some python tutorials focused on astronomy specific stuff. It covers Jupyter notebooks, plotting in Python, and eventually astropy tables, which are a very useful data table format. It does assume some knowledge of basic Python.
-* [Sinistra](http://sinistra.readthedocs.org/): A Python library that has many useful astronomy related functions and classes that may not be found in other packages. There are a lot of simple things that are pretty simple to do, but having them already done is a time saver.
-* [Betterplotlib](http://betterplotlib.readthedocs.org/): A Python library that acts as a wrapper to matplotlib to make Python plotting nicer and easier.
-* [Astropy Tutorials](http://www.astrobetter.com/astropy-tutorials-learn-how-to-do-common-astro-tasks-with-astropy-and-python/): Learn how to do common astro tasks with astropy and Python from the good folks at AstroBetter.
+# Python Tutorials
+Members of the GEG have written some introductory Python tutorials that are hosted [here](https://github.com/gillenbrown/PythonTutorial). These assume some knowledge of Python, but introduce Jupyter notebooks and Python plotting, and will be expanded in the future. 
+
+There are also [Astropy Tutorials](http://www.astrobetter.com/astropy-tutorials-learn-how-to-do-common-astro-tasks-with-astropy-and-python/) on AstroBetter than introduce some useful things Astropy can do.
 
 # Other Python related pages
 * [[Source Extractor from within Python]]
 * [[EzGal]]
+* [[Pyraf]]
+
+# Other Useful Links
+* [Sinistra](http://sinistra.readthedocs.org/): A Python library that has many useful astronomy related functions and classes that may not be found in other packages. There are a lot of simple things that are pretty simple to do, but having them already done is a time saver.
+* [Betterplotlib](http://betterplotlib.readthedocs.org/): A Python library that acts as a wrapper to matplotlib to make Python plotting nicer and easier.
