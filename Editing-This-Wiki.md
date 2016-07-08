@@ -97,6 +97,15 @@ turns into...
 
 Notice how the outer pipes are not needed, and they don't need to be all lined up for it to format properly. Those things just make it easier to look at when editing. Also notice how the locations of the colons in the second row determines how the columns are aligned.
 
+#### Horizontal Lines
+
+Putting three or more hypens `-`, underscores `_`, or asterisks `*` will put a line, like this.
+
+***
+
+#### Linking to specific parts of a document
+
+Each header creates a new section that you can link to. Within the same document, just link to `#name of header`. For example, `#Linking to specific parts of a document` goes [to this section.](#Linking to specific parts of a document) This can be used to create a table of contents, like was done here.
 
 # Creating New Pages
 
