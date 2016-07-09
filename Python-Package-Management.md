@@ -1,0 +1,53 @@
+Python package managment is one area where Python is not very good. There is a hodgepodge of ways to accomplish the same thing, and many of the solutions aren't all that great. This page won't cover everything, but some of the best ways to set up a Python installation.
+
+# Simplest solution
+
+`pip` is a tool included with Python that allows you to easily install other packages. Simple call `pip install the_package` to install packages. This might throw an error, so call `sudo pip install the_package`. This is not recommended, since this installs all packages globally. Different projects may require different packages that can conflict in their dependencies. Installing everything globally, while good enough for simple use, may cause some problems down the road. Also, some packages like SciPy can be hard to install otherwise. 
+
+# Conda
+
+Conda is the easiest and probably best way to install everything. It makes things very easy. The main idea behind Conda is having environments, which are like independent Python installations that are easy to modify. You can have multiple environments, with different packages installed in each or even different versions of Python.
+
+### One major downside: This isn't compatible with CSH.
+
+If you're going to use Conda, the simplest way to do things is just to download the [Anaconda Package](https://docs.continuum.io/anaconda/install#anaconda-for-os-x-command-line-install). It contains everything you need to get started. It does have some extra stuff like a bunch of R packages that you probably don't need.
+
+The preferred way to get going is to [install Miniconda](http://conda.pydata.org/docs/install/quick.html#os-x-miniconda-install), which just contains the package manager portion. 
+
+No matter how you install it, you are now ready to get going. This page has some commands that will get you started, but you can also follow the [30 minute test drive](http://conda.pydata.org/docs/test-drive.html), which is fantastic and really gets you off on the right foot.
+
+The first thing we need to do is create an enviroment. This can be done by calling the following command from the command line
+
+```
+conda create --name test
+```
+
+Then type
+
+```
+source activate test
+```
+
+to enter the environment. You'll see the name of your environment in parenthesis to the left of your command line prompt. You can then install packages into it. This is done by
+
+```
+conda install scipy
+```
+
+Most packages you will want are available via a `conda install`, but others will not. This is because Conda takes the complicated packages (like SciPy), and puts them into a binary that is easy to install. Installing these packages otherwise can require various things such as a working Fortran compiler or various other nonsense that can be a total pain to get working. Conda takes care of all of this. This is the primary advantage of Conda. Things are so much easier to install than they would be otherwise. 
+
+For an astronomy specific installation, you'll definitely want to install the following things (all with Conda):
+* scipy
+* astropy
+* matplotlib
+
+Some others are also great:
+* ipython
+* jupyter
+
+For packages that aren't availble via `conda install`, you can simply `pip install` them. 
+
+# Your own packages
+
+If you develop your own packages that you would like to import, or have downloaded someone else's code that you want to import (and haven't done so with `pip` or `conda`), you'll need to put them in a directory that Python knows about. To do this, you'll need to edit your shell configuration file.  
+## Under construction
