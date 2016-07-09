@@ -28,6 +28,10 @@ Then you'll need to change the permissions of your file to be executable. One wa
 
 When you have a Python script like this, there are some best practices to be aware of. [Read this for more info.](http://stackoverflow.com/questions/419163/what-does-if-name-main-do) The recommendations here aren't absolutely necessary, but may be helpful in some circumstances. 
 
+# Python Package Management
+
+Installing and managing Python packages is very important, but can be really difficult with Python. See the [[Python Package Management]] page for more info.
+
 # Python Tutorials
 Members of the GEG have written some introductory Python tutorials that are hosted [here](https://github.com/gillenbrown/PythonTutorial). These assume some knowledge of Python, but introduce Jupyter notebooks and Python plotting, and will be expanded in the future. 
 
