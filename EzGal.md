@@ -6,7 +6,7 @@ Stellar population synthesis models combine our knowledge of stellar evolution a
 
 # Installing EzGal
 
-EzGal can be installed by running `git clone https://github.com/dpgettings/ezgal.git` in a terminal. It will download the code into the directory you are in. Make sure you download the code into a path that Python knows about, so you can import it. It comes with two of the most popular models. If you want more models, check the [EzGal page here](http://www.baryons.org/ezgal/download.php#model-file-downloads) for instructions on how to get more. The downloads can take a while if you download all of them. You will likely only need the Bruzual and Charlot 2003 model set.
+EzGal can be installed by running `git clone https://github.com/dpgettings/ezgal.git` in a terminal. It will download the code into the directory you are in. Make sure you download the code into a path that Python knows about, so you can import it. Follow the [instructions here](https://github.com/UMKCgeg/Wiki/wiki/Python-Package-Management#your-own-packages) The default download comes with two of the most popular models. If you want more models, check the [EzGal page here](http://www.baryons.org/ezgal/download.php#model-file-downloads) for instructions on how to get more. The downloads can take a while if you download all of them. You will likely only need the Bruzual and Charlot 2003 model set.
 
 # Using EzGal
 
