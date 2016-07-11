@@ -8,7 +8,7 @@ Python package managment is one area where Python is not very good. There is a h
 
 Conda is the easiest and probably best way to install everything. It makes things very easy. The main idea behind Conda is having environments, which are like independent Python installations that are easy to modify. You can have multiple environments, with different packages installed in each or even different versions of Python.
 
-### One major downside: This isn't compatible with CSH.
+### One major downside: This isn't fully compatible with CSH.
 
 If you're going to use Conda, the simplest way to do things is just to download the [Anaconda Package](https://docs.continuum.io/anaconda/install#anaconda-for-os-x-command-line-install). It contains everything you need to get started. It does have some extra stuff like a bunch of R packages that you probably don't need.
 
@@ -22,7 +22,7 @@ The first thing we need to do is create an enviroment. This can be done by calli
 conda create --name test
 ```
 
-Then type
+If you aren't using CSH or TCSH, tehn you can type
 
 ```
 source activate test
@@ -47,7 +47,17 @@ Some others are also great:
 
 For packages that aren't availble via `conda install`, you can simply `pip install` them. 
 
+### Using Conda on CSH
+
+If you are using a C Shell variant, you won't be able to enter different environments. You should, however, still be able to install everything into the root and have it all work. You won't have different environments, but you will have the ease of installing things with Conda. 
+
 # Your own packages
 
-If you develop your own packages that you would like to import, or have downloaded someone else's code that you want to import (and haven't done so with `pip` or `conda`), you'll need to put them in a directory that Python knows about. To do this, you'll need to edit your shell configuration file.  
-## Under construction
+If you develop your own packages that you would like to import, or have downloaded someone else's code (without using pip or Conda) that you want to import, you'll need to put them in a directory that Python knows about. To do this, you'll need to edit your shell configuration file. You'll need to add lines like the ones below (for tcsh).
+
+```
+setenv PYTHONPATH /path/to/your/code
+setenv PYTHONPATH ${PYTHONPATH}:/other/paths/code/is
+```
+
+The first line sets the variable, the second appends to it. Wherever your code that you want to import is, add those files to the`PYTHONPATH` variable. After restarting your shell, Python will be able to find the code located there.
