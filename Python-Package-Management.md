@@ -4,6 +4,14 @@ Python package managment is one area where Python is not very good. There is a h
 
 `pip` is a tool included with Python that allows you to easily install other packages. Simple call `pip install the_package` to install packages. This might throw an error, so call `sudo pip install the_package`. This is not recommended, since this installs all packages globally. Different projects may require different packages that can conflict in their dependencies. Installing everything globally, while good enough for simple use, may cause some problems down the road. Also, some packages like SciPy can be hard to install otherwise. 
 
+# Virtual Environments
+
+Virtual environments solve the problem above of conflicting Python installations. They allow you to have multiple sandboxed Python environments. Things can still be difficult to install, but having virtual enviroments is the best practice to ensure that you don't have any conflicts. 
+
+Virtual environments are made with the Python package `virtualenv`. To install it, simply type `pip install virtualenv`, with `sudo` if that throws an error.
+
+To create a virtual environment, call `virtualenv name_of_new_environment` from the command line. This will install a few things in the folder `./name_of_new_environment`. That path is relative to wherever you were when you created the environment. We then need to activate the environment. To do this, call `source name_of_new_environment/bin/activate.csh` (assuming you're on a C shell, like the GEG machines are). You'll then see the name of the environment to the left of the command line prompt. You can then install packages with `pip`, and they will be local to your environment, not global.  
+
 # Conda
 
 Conda is the easiest and probably best way to install everything. It makes things very easy. The main idea behind Conda is having environments, which are like independent Python installations that are easy to modify. You can have multiple environments, with different packages installed in each or even different versions of Python.
