@@ -4,6 +4,15 @@ Python package managment is one area where Python is not very good. There is a h
 
 `pip` is a tool included with Python that allows you to easily install other packages. Simple call `pip install the_package` to install packages. This might throw an error, so call `sudo pip install the_package`. This is not recommended, since this installs all packages globally. Different projects may require different packages that can conflict in their dependencies. Installing everything globally, while good enough for simple use, may cause some problems down the road. Also, some packages like SciPy can be hard to install otherwise. 
 
+Note that pip can also install packages from GitHub, no matter which solution here you end up using. To do that, follow this recipe:
+
+```
+pip install git+git://github.com/user/repo.git@branch
+```
+
+For example, if you want to install [[EzGal]], call `pip install git+git://github.com/dpgettings/ezgal.git@master
+`. You'll almost always want the master branch.
+
 # Virtual Environments
 
 Virtual environments solve the problem above of conflicting Python installations. They allow you to have multiple sandboxed Python environments. Things can still be difficult to install, but having virtual enviroments is the best practice to ensure that you don't have any conflicts. 
