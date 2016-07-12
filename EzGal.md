@@ -6,7 +6,23 @@ Stellar population synthesis models combine our knowledge of stellar evolution a
 
 # Installing EzGal
 
-EzGal can be installed by running `git clone https://github.com/dpgettings/ezgal.git` in a terminal. It will download the code into the directory you are in. Make sure you download the code into a path that Python knows about, so you can import it. Follow the [instructions here](https://github.com/UMKCgeg/Wiki/wiki/Python-Package-Management#your-own-packages) The default download comes with two of the most popular models. If you want more models, check the [EzGal page here](http://www.baryons.org/ezgal/download.php#model-file-downloads) for instructions on how to get more. The downloads can take a while if you download all of them. You will likely only need the Bruzual and Charlot 2003 model set.
+The easiest way to install EzGal is with pip, which can take GitHub URLs. Run the following:
+
+```
+pip install git+git://github.com/dpgettings/ezgal.git@master
+```
+
+This will take care of everything for you. 
+
+If that won't work for whatever reason, EzGal can be installed by running `git clone https://github.com/dpgettings/ezgal.git` in a terminal. It will download the code into the directory you are in. Make sure you download the code into a path that Python knows about, so you can import it. Follow the [instructions here](https://github.com/UMKCgeg/Wiki/wiki/Python-Package-Management#your-own-packages) for info on making sure Python can import EzGal.
+
+The default download comes with two of the most popular models. If you want more models, check the [EzGal page here](http://www.baryons.org/ezgal/download.php#model-file-downloads) for instructions on how to get more. The downloads can take a while if you download all of them. You will likely only need the Bruzual and Charlot 2003 model set.
+
+Also note that EzGal is only compatible with Python 2 at the moment. You'll also need to install PyFits (which is an outdated package, actually) with `pip install pyfits`
+
+## Error
+
+After you install EzGal, when running it for the first time (see below for what you'll actually do), you might encounter an error. It will be related to PyFits, and will be complaining about something related to missing cards or header keywords. This error only affects the metadata in the models, which isn't that important and won't affect any of the outputs. You can find the lines of code in EzGal that causes the error, and comment our the lines that cause the error. Keep the function it's in, obviously, but there doesn't have to be anything in it (other than possibly a return statement). This error needs to be documented in more detail, since it can't be replicated at the moment. If you discover this error yourself, please update this section with more info. 
 
 # Using EzGal
 
@@ -24,6 +40,7 @@ The code below shows how to get magnitude predictions for different filters at m
 
 ```python
 import ezgal
+import numpy as np
 
 # create the model object
 model = ezgal.ezgal("bc03_ssp_z_0.02_chab.model")
