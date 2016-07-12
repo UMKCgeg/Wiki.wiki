@@ -2,7 +2,7 @@
 Every other week after the main GEG meeting we discuss a paper. Please edit this page to submit paper suggestions or use the form linked below. Mark and Dan will then review the suggestions and make a final call as to what papers we will discuss.
 
 ***
-Next paper (2016 July 13): [Kravtsov & Borgani (2012)](http://www.annualreviews.org/doi/pdf/10.1146/annurev-astro-081811-125502)
+Next paper (2016 July 20): [Kravtsov & Borgani (2012)](http://www.annualreviews.org/doi/pdf/10.1146/annurev-astro-081811-125502)
 ***
 Paper suggestions:  
 [Papovich (2008)](http://adsabs.harvard.edu/abs/2008ApJ...676..206P)  
