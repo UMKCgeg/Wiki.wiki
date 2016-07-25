@@ -43,6 +43,10 @@ There are also [Astropy Tutorials](http://www.astrobetter.com/astropy-tutorials-
 * [[PyRAF]]: A wrapper for IRAF in Python
 * [[Publicizing Your Code]]: Has info on how to make your Python code easily accessible to others with `pip`.
 
+# Python scripts uploaded
+This section lists the scripts that have been uploaded to this wiki.
+* [center.ipynb](https://github.com/UMKCgeg/Wiki/blob/master/python_code/center.ipynb): This Notebook shows how to find the center of an overdensity using only a catalog. 
+
 # Other Useful Links
 * [Sinistra](http://sinistra.readthedocs.org/): A Python library that has many useful astronomy related functions and classes that may not be found in other packages. There are a lot of simple things that are pretty simple to do, but having them already done is a time saver.
 * [Betterplotlib](http://betterplotlib.readthedocs.org/): A Python library that acts as a wrapper to matplotlib to make Python plotting nicer and easier.
