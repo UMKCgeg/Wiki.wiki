@@ -6,7 +6,8 @@ Continuing Paper at section 3.8 (2016 August 3): [Kravtsov & Borgani (2012)](htt
 ***
 Paper suggestions:  
 [Papovich (2008)](http://adsabs.harvard.edu/abs/2008ApJ...676..206P)  
-[NIKA2](http://arxiv.org/abs/1605.09549)
+[NIKA2](http://arxiv.org/abs/1605.09549)  
+[Martini (2013)](http://adsabs.harvard.edu/abs/2013ApJ...768....1M)
 
 ***
 Previous papers
