@@ -10,7 +10,7 @@ Paper suggestions:
 [Press & Schechter (1974)](http://adsabs.harvard.edu/abs/1974ApJ...187..425P)  
 [Tully & Fisher (1977)](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1977A%26A....54..661T)  
 [Faber & Jackson (1976)](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1976ApJ...204..668F)  
-[Dessler (1980) (Original Paper)](http://adsabs.harvard.edu/abs/1980ApJ...236..351D)
+[Dessler (1980)](http://adsabs.harvard.edu/abs/1980ApJ...236..351D)
 
 ***
 Previous papers
