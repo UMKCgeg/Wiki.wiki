@@ -2,7 +2,7 @@
 Every other week after the main GEG meeting we discuss a paper. Please edit this page to submit paper suggestions or use the form linked below. Mark and Dan will then review the suggestions and make a final call as to what papers we will discuss.
 
 ***
-Paper being discussed August 17 [Papovich (2015)](http://adsabs.harvard.edu/abs/2015ApJ...803...26P)  
+Paper being discussed August 17: [Papovich et al. (2015)](http://adsabs.harvard.edu/abs/2015ApJ...803...26P)  
 ***
 Paper suggestions:  
 [Papovich (2008)](http://adsabs.harvard.edu/abs/2008ApJ...676..206P)  
