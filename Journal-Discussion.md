@@ -5,6 +5,7 @@ Every other week after the main GEG meeting we discuss a paper. Please edit this
 Continuing Paper at section 3.8 (2016 August 3): [Kravtsov & Borgani (2012)](http://www.annualreviews.org/doi/pdf/10.1146/annurev-astro-081811-125502)
 ***
 Paper suggestions: 
+
 [Papovich (2015)](http://adsabs.harvard.edu/abs/2015ApJ...803...26P) 
 [Papovich (2008)](http://adsabs.harvard.edu/abs/2008ApJ...676..206P)  
 [Martini (2013)](http://adsabs.harvard.edu/abs/2013ApJ...768....1M)  
