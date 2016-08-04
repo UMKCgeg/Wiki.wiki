@@ -6,7 +6,7 @@ Paper being discussed August 17: [Papovich et al. (2015)](http://adsabs.harvard.
 ***
 Paper suggestions:  
 [Papovich (2008)](http://adsabs.harvard.edu/abs/2008ApJ...676..206P)  
-[Martini (2013)](http://adsabs.harvard.edu/abs/2013ApJ...768....1M)  
+[Martini et al. (2013)](http://adsabs.harvard.edu/abs/2013ApJ...768....1M)  
 [Press & Schechter (1974)](http://adsabs.harvard.edu/abs/1974ApJ...187..425P)  
 [Tully & Fisher (1977)](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1977A%26A....54..661T)  
 [Faber & Jackson (1976)](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1976ApJ...204..668F)  
