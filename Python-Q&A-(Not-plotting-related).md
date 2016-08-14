@@ -21,7 +21,7 @@ As a remainder, CSV stands for "comma-separated-file". If you have an array of d
 Okay ! you might have a csv file and might be wondering how the heck do i load it into python and use it for other stuff. So please go this page for further details [CSV parsing/handling](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes#csv-file-handling-and-one-liners)
 
 **5. How do i find binomial error for simple number fractions?** : 
-> Coming soon (yeah i am lazy XD)
+ If you are finding fractions in your study and want to find binomial confidence limits to you results (error bars). Then look at this article [Binomial errors](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes#binomial-confidence-intervals-)
 
 **6. How do i load a fits image using python?** :  
 > Coming soon
