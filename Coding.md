@@ -5,3 +5,5 @@ Coding is an extremely important part of astronomy research, so knowing how to t
 * [[Python]]
 * [[Using Github]]
 * [[Publicizing Your Code]]
+* [[Python Q&A (Not plotting related)]]
+* [[Python Q&A(Plotting related)]]
