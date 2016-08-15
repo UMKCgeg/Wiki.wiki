@@ -25,10 +25,12 @@ Okay ! you might have a csv file and might be wondering how the heck do i load i
  If you are finding fractions in your study and want to find binomial confidence limits to you results (error bars). Then look at this article [Binomial errors](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes#binomial-confidence-intervals-)
 
 **6. How do i load a fits image using python?** :  
-> Coming soon
+ 
+Whatever you need is located in this section [Load Fits image](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#1load-a-fits-file-)
 
 **7. How do i cut small postage stamps from a large image using python?** :  
->Coming soon
+
+While there is a full routine with other features, the simple task of cutting images can be done by following this link [Cutouts](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#4-cut-out-small-images-)
 
 **8. Is there anyway that i can do automatic stretch when displaying images in python?** : 
 >Coming soon
@@ -57,3 +59,16 @@ Yes !
 **14. I have just list of RA and DECs in a survey, how do i find area that they cover in the sky?**
 >Coming soon
 
+**15. What are different types of stretches that can be done? How to implement them** :  
+>Coming soon  
+
+**16. How do i convert RA and DEC at a given location of the image to pixel coordinates?** :  
+
+You can use the following implementation to convert the sky coordinates to pixel coordinates. It requires WCS object.
+Follow this link [World2pix](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#3-convert-sky-ra-and-dec-to-pixel-coordinates-)
+
+**17. How do i use/load the header information of the image** :  
+Here is how you can achieve this [Header and WCS](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#2-header-wcs-of-the-fits-image-)
+
+**18. How do write a 2D array to an image with header information?** :  
+Follow this link to write your data into a fits file [Writing FITS file](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#5-okay--now-how-do-i-write-a-fits-file-).
