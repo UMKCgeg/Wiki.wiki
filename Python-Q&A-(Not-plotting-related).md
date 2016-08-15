@@ -33,10 +33,25 @@ Whatever you need is located in this section [Load Fits image](https://github.co
 While there is a full routine with other features, the simple task of cutting images can be done by following this link [Cutouts](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#4-cut-out-small-images-)
 
 **8. Is there anyway that i can do automatic stretch when displaying images in python?** : 
->Coming soon
+Yes (assuming that you want to do this on a postage stamp). The concept is as follows :  
+1. First you take the cutout of a galaxy you need
+2. Make a flattened version of the 2D array cutout image data using `cutout.data.flat`
+3. Use this data to run a sigma clipping process to clip out ridiculously high or values in the image
+4. Use the upper and lower limits to stretch the image.
+
+This can be automated on every image, works pretty good.
+
+```python
+sigma_clipped=ro.removeoutliers(np.array(to_be_clipped_data),nsigma=7, remove='both', center='median', niter=np.Inf, retind=False, verbose=False)
+
+# see sigma clipping code description for extra details. 
+# max and min of the sigma_clipped will tell you the min and max stretch, you have to play around a little bit to finalize the stretch. This is where it gets semi automated.
+```
+
+>Note : Please look for my page on sigma clipping process code [Sigma Clipping](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes#sigma-clipping)
 
 **9. Can i create custom markers (like in ds9) in python?** :  
-Yes you can, 
+Yes you can! 
 
 >Coming soon
 
@@ -72,3 +87,6 @@ Here is how you can achieve this [Header and WCS](https://github.com/AgentM-GEG/
 
 **18. How do write a 2D array to an image with header information?** :  
 Follow this link to write your data into a fits file [Writing FITS file](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes/_edit#5-okay--now-how-do-i-write-a-fits-file-).
+
+**19. Example code for sigma clipping process** :  
+You can find the sigma clipping example code at this page [Sigma Clipping](https://github.com/AgentM-GEG/GalaxyPairs/wiki/Python-codes#sigma-clipping)
