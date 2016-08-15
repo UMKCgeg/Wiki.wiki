@@ -1,0 +1,3 @@
+Welcome to the second variant of the python Q&A. This page is dedicated towards addressing questions related to plotting that you encountered during your research, along with the solution you came up with. Share the stuff that makes your plots look pretty and can make them look publishable. All other questions that are not related to plotting should be addressed in other page [Python Q&A(Non Plotting)](https://github.com/UMKCgeg/Wiki/wiki/Python-Q&A-%28Not-plotting-related%29)
+
+>Note : This page is under construction. I am currently getting the other page up and running. Will pick it up soon and you can expect this page to be full of stuff by the start of August. - M
