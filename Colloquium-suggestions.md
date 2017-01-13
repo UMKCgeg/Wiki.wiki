@@ -5,5 +5,5 @@ Suggested videos for weekly colloquium
 [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
 [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
 [Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen
-
-[Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df/media.m4v?downloadOnly=true) - Alexandra Pope
+[Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope
+[The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen 
