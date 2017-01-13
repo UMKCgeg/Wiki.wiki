@@ -4,3 +4,4 @@ Suggested videos for weekly colloquium
 [The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard  
 [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
 [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
+[Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen
