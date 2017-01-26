@@ -12,6 +12,6 @@ Suggested videos for weekly colloquium
 [Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
 [Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
 [Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman  
-[Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett
+[Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett  
 [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
 [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/portal/section/b113cf84-52ee-4e1b-b5d2-15e437fe43b4) - Guillermo Barro  
