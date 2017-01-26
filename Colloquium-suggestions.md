@@ -10,4 +10,5 @@ Suggested videos for weekly colloquium
 [Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV-5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
 [The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb  
 [Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
-[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly
+[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
+[Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman  
