@@ -8,4 +8,5 @@ Suggested videos for weekly colloquium
 [Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope  
 [The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen  
 [Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV-5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb
+
 [The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb
