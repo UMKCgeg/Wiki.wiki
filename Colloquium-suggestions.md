@@ -19,3 +19,4 @@ Suggested videos for weekly colloquium
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
 [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
 [Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker   
+[Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
