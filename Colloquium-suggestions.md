@@ -15,7 +15,7 @@ Suggested videos for weekly colloquium
 [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
 
 [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
-[The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine   
+
 [The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks  
 
 90 minute video lectures
@@ -26,4 +26,5 @@ Suggested videos for weekly colloquium
 [Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
 [Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
 [Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman  
-[Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker   
+[Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker  
+[The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine    
