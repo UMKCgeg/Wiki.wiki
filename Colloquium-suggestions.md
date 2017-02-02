@@ -13,10 +13,8 @@ Suggested videos for weekly colloquium
 [Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo  
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
 [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
-
 [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
-
-[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks  
+[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks -- Link broken
 
 90 minute video lectures
 ----
