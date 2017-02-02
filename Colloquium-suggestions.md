@@ -1,5 +1,7 @@
 Suggested videos for weekly colloquium
 ---
+60 minute lectures
+---
 [Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou  
 [The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard  
 [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
