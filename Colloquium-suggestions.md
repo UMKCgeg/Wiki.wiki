@@ -7,10 +7,7 @@ Suggested videos for weekly colloquium
 [Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen  
 [Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope  
 [The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen  
-[Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV-5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
-[The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb  
-[Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
-[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
+[Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV-  
 [Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman  
 [Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett  
 [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
@@ -21,4 +18,13 @@ Suggested videos for weekly colloquium
 [Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker   
 [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
 [The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine   
-[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks   
+[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks  
+
+90 minute video lectures
+----
+
+5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
+[The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb  
+[Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
+[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
+ 
