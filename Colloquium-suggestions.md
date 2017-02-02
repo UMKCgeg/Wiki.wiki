@@ -2,7 +2,6 @@ Suggested videos for weekly colloquium
 ---
 60 minute lectures
 ---
-[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou  
 [The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard  
 [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
 [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
@@ -20,7 +19,7 @@ Suggested videos for weekly colloquium
 
 90 minute video lectures
 ----
-
+[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou  
 [Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV- 5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
 [The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb  
 [Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
