@@ -9,7 +9,7 @@ Suggested videos for weekly colloquium
 [The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen  
 [Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett  
 [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
-[Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/portal/section/b113cf84-52ee-4e1b-b5d2-15e437fe43b4) - Guillermo Barro  
+[Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro  
 [Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo  
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
 [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
