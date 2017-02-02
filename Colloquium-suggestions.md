@@ -4,18 +4,18 @@ Suggested videos for weekly colloquium
 ---
 [Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou  
 [The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard  
-[Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
-[Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
+DM - [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
+DM - [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
 [Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen  
 [Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope  
 [The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen  
 [Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett  
-[Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
-[Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro  
+DM - [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
+DM - [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro  
 [Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo  
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
-[Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
-[Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
+DM - [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
+DM - [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
 [The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks -- **Link broken?**
 
 90 minute video lectures
