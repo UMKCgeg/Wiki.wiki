@@ -11,13 +11,13 @@ DM - [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?]
 [The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen, Caltech, Feb 26, 2014  
 [Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett, Israel Institute for Advanced Studies, Jan 1, 2013  
 DM - [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville, IAS, Nov 4, 2014  
-DM - [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro  
-[Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo  
-[Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
-DM - [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel  
-DM - [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum   
-[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks -- **Link broken?**  
-[The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine    
+DM - [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro, Caltech, Nov 3, 2014  
+[Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo, Caltech, Feb 24, 2014  
+[Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker, IAS, Dec 6, 2016  
+DM - [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel, IAS, Sep 27, 2016  
+DM - [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum, IAS, Dec 1, 2015   
+[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks, STSci, Nov 18, 2009
+[The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine, IAS, Oct 15, 2008    
 90 minute video lectures
 ----
 [Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV- 5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
