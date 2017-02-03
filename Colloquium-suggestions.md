@@ -2,9 +2,9 @@ Suggested videos for weekly colloquium
 ---
 60 minute lectures
 ---
-[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou  
-[The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard  
-DM - [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov  
+[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou, CfA Colloquium, April 9, 2015  
+[The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard, CfA Colloquium, February 27, 2014  
+DM - [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov, IAS, September 22, 2015  
 DM - [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
 [Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen  
 [Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope  
