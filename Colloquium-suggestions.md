@@ -21,8 +21,8 @@ DM - [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-Piete
 90 minute video lectures
 ----
 [Basic Principles of Structure Formation](https://www.youtube.com/watch?v=do7TCgV- 5qo&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA&index=2) - Avi Loeb  
-[The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb  
-[Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
-[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly  
-[Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman  
-[Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker  
+[The First Galaxies and Reionization ](https://www.youtube.com/watch?v=IUphf0ZdkKo&index=6&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Avi Loeb, Israel Institute for Advanced Studies, Jan 1, 2013  
+[Getting the Information: Imaging, Spectroscopy, etc. ](https://www.youtube.com/watch?v=ykGigtwXxaA&index=14&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly, Israel Institute for Advanced Studies, Jan 3, 2013  
+[Statistical Descriptions of the Galaxy Populations](https://www.youtube.com/watch?v=zAyI803e8pg&index=19&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Simon Lilly, Israel Institute for Advanced Studies, Jan 6, 2013  
+[Introduction to Active Galactic Nuclei](https://www.youtube.com/watch?v=qx3ZULgfg7A&index=20&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Timothy Heckman, Israel Institute for Advanced Studies, Jan 6, 2013  
+[Star Formation and ‘Feedback’](https://video.ias.edu/pitp/2016/0727-EveOstriker) - Eve Ostriker, IAS, Jul 27, 2016  
