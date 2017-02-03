@@ -2,15 +2,15 @@ Suggested videos for weekly colloquium
 ---
 60 minute lectures
 ---
-[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou, CfA Colloquium, April 9, 2015  
-[The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard, CfA Colloquium, February 27, 2014  
-DM - [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov, IAS, September 22, 2015  
-DM - [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch  
-[Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen  
-[Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope  
-[The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen  
-[Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett  
-DM - [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville  
+[Sackler Lecture: Cosmology with Planck 2015](https://www.youtube.com/watch?v=amDIP3A_R4w) - George Efstathiou, CfA Colloquium, Apr 9, 2015  
+[The Large-Scale Distribution of Baryons](https://www.youtube.com/watch?v=klP2sIpous8) - Brice Ménard, CfA Colloquium, Feb 27, 2014  
+DM - [Order Out of Chaos: Formation of galaxies in hierarchical universe](https://video.ias.edu/jointastro/2015/0922-AndreyKravtsov) - Andrey Kravtsov, IAS, Sep 22, 2015  
+DM - [Dark Matter Substructure: Cosmological Treasure Trove or a Pandora's Box?](https://video.ias.edu/jointastro/2016/1213-FrankvandenBosch) - Frank van den Bosch, IAS, Dec 13, 2016  
+[Galaxy Clusters and the Dark Universe](https://www.youtube.com/watch?v=Brlb97L8TAI) - Steve Allen, CfA, Nov 19, 2013  
+[Dust-Obscured Activity in High Redshift Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4f94b661-61f9-4dc3-b7bd-a9d5b3b3e1df?ec=true) - Alexandra Pope, Caltech, Oct 16, 2013  
+[The Structure and Evolution of Dark Matter Halos](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/1bff6577-6f7c-47ac-b564-9aa96a322406?ec=true) - Andrew Pontzen, Caltech, Feb 26, 2014  
+[Cosmology from the Cosmic Microwave Background](https://www.youtube.com/watch?v=d8Ts0LBa_yk&index=7&list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA) - Charles Bennett, Israel Institute for Advanced Studies, Jan 1, 2013  
+DM - [Think Globally, Act Locally: Physical Models of Galaxy Formation in a Cosmological Framework](https://video.ias.edu/jointastro/2014/1104-RachelSomerville) - Rachel Somerville, IAS, Nov 4, 2014  
 DM - [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/f6f3546b-e254-4c79-99fd-5090dc36f3d6?ec=true) - Guillermo Barro  
 [Molecular Gas, AGNs, Star Formation and Galaxy Evolution: A Local Look at Galaxies Undergoing the Transition](https://mh-echo360-srv2.caltech.edu:8443/ess/echo/presentation/4d21371e-659c-4e53-b20c-1b07cd6cc40e?ec=true) - Katherine Alatalo  
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker  
