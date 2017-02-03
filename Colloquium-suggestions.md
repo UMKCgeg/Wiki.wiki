@@ -16,7 +16,7 @@ DM - [Live fast, die.... small: The Progenitors of the First Quiescent Galaxies]
 [Controlling Star Formation: from Clouds to Galaxies](https://video.ias.edu/jointastro/2016/1206-EveOstriker) - Eve Ostriker, IAS, Dec 6, 2016  
 DM - [Hydrodynamical Simulations of Galaxy Formation: Progress, pitfalls, and promises](https://video.ias.edu/jointastro/2016/0927-VolkerSpringel) - Volker Springel, IAS, Sep 27, 2016  
 DM - [Forming Massive Galaxies](https://video.ias.edu/jointastro/2015/1201-PietervanDokkum) - Pieter van Dokkum, IAS, Dec 1, 2015   
-[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks, STSci, Nov 18, 2009 
+[The Interplay of Accretion and Feedback in the Growth of Galaxy Disks](https://webcast.stsci.edu/webcast/detail.xhtml?talkid=1368&parent=1) - Alyson Brooks, STSci, Nov 18, 2009  
 [The Fifth Element: Astronomical Evidence for Black Holes, Dark Matter, and Dark Energy](https://video.ias.edu/the-fifth-element) - Scott Tremaine, IAS, Oct 15, 2008    
 90 minute video lectures
 ----
